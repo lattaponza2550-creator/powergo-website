@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerGo | เช่าพาวเวอร์แบงค์</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo" onclick="showPage('home')" style="cursor:pointer;">
+                <span>⚡</span> PowerGo
+                <small>POWER BANK SHARING</small>
+            </div>
+            <nav>
+                <a href="javascript:void(0)" onclick="showPage('home')">หน้าแรก</a>
+                <a href="javascript:void(0)" onclick="showPage('stations')">จุดให้บริการ</a>
+                <a href="javascript:void(0)" onclick="showPage('howto')">วิธีใช้งาน</a>
+                <a href="javascript:void(0)" onclick="showPage('price')">ราคา</a>
+                <a href="javascript:void(0)" onclick="showPage('about')">เกี่ยวกับเรา</a>
+                <button class="login-btn" onclick="showPage('login')">เข้าสู่ระบบ</button>
+            </nav>
+        </header>
+
+        <!-- ================= PAGE 1: หน้าแรก (HOME) ================= -->
+        <main id="page-home" class="page-content active">
+            <section class="hero">
+                <div class="hero-content">
+                    <div class="tag">POWER BANK SHARING</div>
+                    <h1>เช่าพาวเวอร์แบงค์<br><span>ง่ายๆ ใกล้คุณ</span></h1>
+                    <p>สะดวก รวดเร็ว ได้พลังเต็มที่ทุกที่ ทุกเวลา</p>
+                    <div class="hero-features">
+                        <div onclick="showPage('stations')" style="cursor:pointer;"><span>📍 ค้นหาสถานีใกล้คุณ</span></div>
+                        <div onclick="showPage('howto')" style="cursor:pointer;"><span>▣ สแกน QR Code เพื่อเช่า</span></div>
+                        <div onclick="showPage('howto')" style="cursor:pointer;"><span>⚡ พร้อมใช้งานทุกที่ ทุกเวลา</span></div>
+                    </div>
+                    <button class="main-button" onclick="showPage('stations')">ค้นหาสถานีใกล้ฉัน</button>
+                </div>
+
+                <div class="machine-area" onclick="showPage('howto')" style="cursor:pointer;" title="คลิกเพื่อดูวิธีเช่า">
+                    <div class="power-machine">
+                        <div class="machine-screen">
+                            <div class="bolt">⚡</div>
+                            <div>PowerGo</div>
+                            <small>SCAN QR CODE</small>
+                        </div>
+                        <div class="slots">
+                            <div></div><div></div><div></div>
+                            <div></div><div></div><div></div>
+                        </div>
+                        <div class="machine-logo">PowerGo</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CARDS หน้าแรก -->
+            <section class="cards">
+                <div class="card">
+                    <h2>วิธีเช่า</h2>
+                    <div class="info"><b>1. สแกน QR Code</b><p>สแกนที่หน้าตู้เพื่อเริ่มการเช่า</p></div>
+                    <div class="info"><b>2. รับพาวเวอร์แบงค์</b><p>หยิบพาวเวอร์แบงค์ออกจากตู้</p></div>
+                    <div class="info"><b>3. เริ่มใช้งาน</b><p>ชาร์จโทรศัพท์ได้ทันที</p></div>
+                    <button class="detail-button" onclick="showPage('howto')">ดูขั้นตอนแบบละเอียด</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2>อัตราค่าเช่า</h2>
+                    </div>
+                    <div class="price-row"><b>30 นาที</b><strong>10 บาท</strong></div>
+                    <div class="price-row"><b>1 ชั่วโมง</b><strong>15 บาท</strong></div>
+                    <div class="price-row"><b>3 ชั่วโมง</b><strong>25 บาท</strong></div>
+                    <div class="price-row"><b>24 ชั่วโมง</b><strong>50 บาท</strong></div>
+                    <button class="detail-button" onclick="showPage('pricedetail')">ดูรายละเอียดเพิ่มเติม</button>
+                </div>
+
+                <div class="card">
+                    <h2>ทำไมต้อง PowerGo?</h2>
+                    <div class="reason"><b>สะดวก</b><p>มีสถานีให้บริการหลายจุด</p></div>
+                    <div class="reason"><b>รวดเร็ว</b><p>เช่าได้ภายในไม่กี่ขั้นตอน</p></div>
+                    <div class="reason"><b>คุ้มค่า</b><p>เริ่มต้นเพียง 10 บาท</p></div>
+                    <button class="detail-button" onclick="showPage('about')">เกี่ยวกับโครงการ</button>
+                </div>
+            </section>
+
+            <!-- ABOUT SECTION หน้าแรก -->
+            <section class="about">
+                <div>
+                    <h2>PowerGo</h2>
+                    <h3>หมดกังวลเรื่องแบตเตอรี่</h3>
+                    <p>บริการเช่าพาวเวอร์แบงค์ ที่ช่วยให้คุณสามารถชาร์จโทรศัพท์ ได้ทุกที่ ทุกเวลา สะดวก รวดเร็ว</p>
+                </div>
+                <div class="qr-box" onclick="showPage('download')" style="cursor:pointer;" title="คลิกเพื่อดาวน์โหลดแอป">
+                    <div class="fake-qr">📱</div>
+                    <p>สแกนเพื่อดาวน์โหลดแอป</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 2: จุดให้บริการ (STATIONS) ================= -->
+        <main id="page-stations" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                <h1 style="margin-top: 15px; color: #007bff;">📍 สถานีใกล้คุณ (ข้อมูลจำลอง)</h1>
+                <p>เลือกจุดบริการใกล้เคียงเพื่อดูรายละเอียดตู้</p>
+                
+                <div class="station-list" style="margin-top: 20px;">
+                    <div class="station-item" onclick="showPage('stationdetail')" style="cursor:pointer;">
+                        <div><h3>🏢 สยามสแควร์ วัน (ชั้น 1)</h3><span>ระยะห่าง 450 ม.</span></div>
+                        <div class="available" style="color: green;"><b>พร้อมใช้งาน 12 เครื่อง ➔</b></div>
+                    </div>
+                    <div class="station-item" onclick="showPage('stationdetail')" style="cursor:pointer;">
+                        <div><h3>🛍️ MBK Center (ชั้น G)</h3><span>ระยะห่าง 650 ม.</span></div>
+                        <div class="warning" style="color: orange;"><b>เหลือน้อย 3 เครื่อง ➔</b></div>
+                    </div>
+                    <div class="station-item" onclick="showPage('stationdetail')" style="cursor:pointer;">
+                        <div><h3>🏬 เซ็นทรัลเวิลด์ (ชั้น 3)</h3><span>ระยะห่าง 1.2 กม.</span></div>
+                        <div class="available" style="color: green;"><b>พร้อมใช้งาน 8 เครื่อง ➔</b></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 3: รายละเอียดสถานีเฉพาะจุด ================= -->
+        <main id="page-stationdetail" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('stations')">⬅️ กลับหน้าจุดให้บริการ</button>
+                <h1 style="margin-top: 15px; color: #007bff;">🏢 สยามสแควร์ วัน (ชั้น 1)</h1>
+                <p>จุดบริการใกล้ประตูทางเข้าลิฟต์แก้ว</p>
+
+                <div class="card" style="margin-top: 20px; line-height: 1.8;">
+                    <p><b>สถานะตู้:</b> <span style="color: green; font-weight: bold;">เปิดให้บริการปกติ</span></p>
+                    <p><b>จำนวนช่องทั้งหมด:</b> 16 ช่อง</p>
+                    <p><b>เครื่องที่พร้อมเช่า:</b> 12 เครื่อง</p>
+                    <p><b>ช่องว่างสำหรับคืน:</b> 4 ช่อง</p>
+                    <p><b>เวลาเปิด-ปิด:</b> 10:00 - 22:00 น.</p>
+                    <button class="main-button" style="width: 100%; margin-top: 15px;" onclick="showPage('howto')">ดูวิธีสแกนเช่าที่ตู้นี้</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 4: วิธีใช้งาน (HOWTO) ================= -->
+        <main id="page-howto" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                <h1 style="margin-top: 15px; color: #007bff;">📱 วิธีการใช้งาน PowerGo</h1>
+                <p>3 ขั้นตอนง่ายๆ ในการใช้งานระบบเช่าพาวเวอร์แบงค์</p>
+
+                <div class="cards" style="margin-top: 20px;">
+                    <div class="card">
+                        <h2>1. สแกน QR Code</h2>
+                        <p>ใช้แอปพลิเคชันสแกน QR Code ที่หน้าตู้สถานี PowerGo</p>
+                    </div>
+                    <div class="card">
+                        <h2>2. รับพาวเวอร์แบงค์</h2>
+                        <p>ตู้จะทำการปลดล็อก หยิบเครื่องออกมารับพลังงานได้ทันที</p>
+                    </div>
+                    <div class="card">
+                        <h2>3. เสียบคืนที่ตู้</h2>
+                        <p>เมื่อใช้งานเสร็จ นำไปเสียบคืนที่ตู้สถานีใดก็ได้ใกล้คุณ</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 5: ราคา (PRICE) ================= -->
+        <main id="page-price" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                <h1 style="margin-top: 15px; color: #007bff;">💵 อัตราค่าบริการ</h1>
+                <p>ราคาสบายกระเป๋า คำนวณตามเวลาการใช้งานจริง</p>
+
+                <div class="card" style="margin-top: 20px; max-width: 500px;">
+                    <div class="price-row"><b>30 นาทีแรก</b><strong style="color: #007bff;">10 บาท</strong></div>
+                    <div class="price-row"><b>1 ชั่วโมง</b><strong style="color: #007bff;">15 บาท</strong></div>
+                    <div class="price-row"><b>3 ชั่วโมง</b><strong style="color: #007bff;">25 บาท</strong></div>
+                    <div class="price-row"><b>เหมาจ่าย 24 ชั่วโมง</b><strong style="color: #28a745;">50 บาท</strong></div>
+                    <button class="detail-button" style="margin-top: 15px;" onclick="showPage('pricedetail')">อ่านเงื่อนไขการคิดเงินเพิ่มเติม</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 6: รายละเอียดเงื่อนไขราคา ================= -->
+        <main id="page-pricedetail" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('price')">⬅️ กลับหน้าอัตราค่าบริการ</button>
+                <h1 style="margin-top: 15px; color: #007bff;">📋 รายละเอียดและเงื่อนไขการชำระเงิน</h1>
+                <div class="card" style="margin-top: 20px; line-height: 1.8;">
+                    <h3>ข้อกำหนดการคิดบริการ:</h3>
+                    <p>• ระบบจะเริ่มนับเวลาทันทีหลังจากพาวเวอร์แบงค์เด้งออกจากตู้</p>
+                    <p>• เงินมัดจำอุปกรณ์ 300 บาท จะถูกกันไว้ในระบบและคืนทันทีหลังส่งคืนพาวเวอร์แบงค์เรียบร้อย</p>
+                    <p>• หากเกิน 24 ชั่วโมง ระบบจะตัดค่าบริการวันละ 50 บาท (สูงสุดไม่เกิน 5 วัน)</p>
+                    <p>• ช่องทางการชำระเงิน: รองรับ PromptPay, Credit/Debit Card และ TrueMoney Wallet</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 7: เกี่ยวกับเรา (ABOUT) ================= -->
+        <main id="page-about" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                <h1 style="margin-top: 15px; color: #007bff;">ℹ️ เกี่ยวกับโครงงาน</h1>
+                <p>รายละเอียดการดำเนินงานและคณะผู้จัดทำโครงงานต้นแบบ</p>
+
+                <div class="card" style="margin-top: 20px; line-height: 1.8;">
+                    <h3 style="color: #007bff; border-bottom: 2px solid #eee; padding-bottom: 8px;">🎓 ข้อมูลคณะผู้จัดทำโครงงาน</h3>
+                    <p style="margin-top: 10px;"><b>ชื่อโครงงาน:</b> ระบบเว็บไซต์จำลองบริการเช่าพาวเวอร์แบงค์ (PowerGo)</p>
+                    <p><b>สาขาวิชา:</b> เทคโนโลยีธุรกิจดิจิทัล</p>
+                    
+                    <div style="margin: 15px 0; padding-left: 10px; border-left: 3px solid #007bff;">
+                        <p><b>รายชื่อสมาชิกในกลุ่ม:</b></p>
+                        <p>1. นายลัทธพล ต๊ะทองดี (รหัสนักศึกษา 69319100010)</p>
+                        <p>2. นายศิวกร สุธาธรรม (รหัสนักศึกษา 69319100012)</p>
+                        <p>3. นายอัครวิทย์ กล่อมสุริวงศ์ (รหัสนักศึกษา 69319100016)</p>
+                    </div>
+
+                    <p><b>อาจารย์ที่ปรึกษา:</b> อาจารย์กินิภา รสจันทร์</p>
+
+                    <h3 style="color: #007bff; border-bottom: 2px solid #eee; padding-bottom: 8px; margin-top: 20px;">🎯 วัตถุประสงค์ของโครงงาน</h3>
+                    <p>1. เพื่อออกแบบและพัฒนาเว็บไซต์ต้นแบบ (Prototype) สำหรับบริการเช่าพาวเวอร์แบงค์</p>
+                    <p>2. เพื่อประยุกต์ใช้ความรู้ด้านเทคโนโลยีธุรกิจดิจิทัลในการสร้างแบบจำลองธุรกิจยุคใหม่</p>
+                    <p>3. เพื่อศึกษาการพัฒนาระบบสลับหน้าแบบ Single Page Application (SPA) ด้วย HTML, CSS และ JavaScript</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 8: เข้าสู่ระบบ (LOGIN) ================= -->
+        <main id="page-login" class="page-content">
+            <section class="section" style="text-align: center;">
+                <div style="text-align: left;">
+                    <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                </div>
+                <h1 style="margin-top: 15px; color: #007bff;">🔑 เข้าสู่ระบบจำลอง</h1>
+                <p>กรอกข้อมูลสมมติเพื่อทดสอบระบบ</p>
+
+                <form style="max-width: 320px; margin: 20px auto; display: flex; flex-direction: column; gap: 12px;" onsubmit="event.preventDefault(); alert('ระบบสมมติ: เข้าสู่ระบบสำเร็จ!'); showPage('home');">
+                    <input type="text" placeholder="ชื่อผู้ใช้งาน (Username)" required style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+                    <input type="password" placeholder="รหัสผ่าน (Password)" required style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+                    <button type="submit" class="main-button" style="margin: 0; width: 100%;">ตกลง / เข้าสู่ระบบ</button>
+                </form>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 9: ดาวน์โหลดแอป (DOWNLOAD) ================= -->
+        <main id="page-download" class="page-content">
+            <section class="section" style="text-align: center;">
+                <div style="text-align: left;">
+                    <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                </div>
+                <h1 style="margin-top: 15px; color: #007bff;">📲 ดาวน์โหลด PowerGo App</h1>
+                <p>รองรับทั้งระบบ iOS และ Android</p>
+
+                <div class="card" style="max-width: 400px; margin: 20px auto; padding: 30px;">
+                    <div style="font-size: 80px;">📱</div>
+                    <p style="margin: 15px 0;">สแกนเพื่อติดตั้งบนสมาร์ตโฟนของคุณ</p>
+                    <button class="main-button" style="width: 100%; margin-bottom: 10px;" onclick="alert('ระบบสมมติ: กำลังดาวน์โหลดไฟล์ติดตั้ง...')">ดาวน์โหลดสำหรับ iOS (App Store)</button>
+                    <button class="main-button" style="width: 100%; background: #007bff;" onclick="alert('ระบบสมมติ: กำลังดาวน์โหลดไฟล์ติดตั้ง...')">ดาวน์โหลดสำหรับ Android (Play Store)</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- ================= PAGE 10: นโยบายความเป็นส่วนตัว (TERMS) ================= -->
+       <!-- ================= PAGE 7: เกี่ยวกับเรา (ABOUT) ================= -->
+        <main id="page-about" class="page-content">
+            <section class="section">
+                <button class="back-btn" onclick="showPage('home')">⬅️ กลับหน้าแรก</button>
+                <h1 style="margin-top: 15px; color: #007bff;">ℹ️ เกี่ยวกับโครงงาน</h1>
+                <p>รายละเอียดการดำเนินงานและคณะผู้จัดทำโครงงานต้นแบบ</p>
+
+                <div class="card" style="margin-top: 20px; line-height: 1.8;">
+                    <h3 style="color: #007bff; border-bottom: 2px solid #eee; padding-bottom: 8px;">🎓 ข้อมูลคณะผู้จัดทำโครงงาน</h3>
+                    <p style="margin-top: 10px;"><b>ชื่อโครงงาน:</b> ระบบเว็บไซต์จำลองบริการเช่าพาวเวอร์แบงค์ (PowerGo)</p>
+                    <p><b>สาขาวิชา:</b> เทคโนโลยีธุรกิจดิจิทัล</p>
+                    
+                    <div style="margin: 15px 0; padding-left: 10px; border-left: 3px solid #007bff;">
+                        <p><b>รายชื่อสมาชิกในกลุ่ม:</b></p>
+                        <p>1. นายลัทธพล ต๊ะทองดี (รหัสนักศึกษา 69319100010)</p>
+                        <p>2. นายศิวกร สุธาธรรม (รหัสนักศึกษา 69319100012)</p>
+                        <p>3. นายอัครวิทย์ กล่อมสุริวงศ์ (รหัสนักศึกษา 69319100016)</p>
+                    </div>
+
+                    <p><b>อาจารย์ที่ปรึกษา:</b> อาจารย์กินิภา รสจันทร์</p>
+
+                    <h3 style="color: #007bff; border-bottom: 2px solid #eee; padding-bottom: 8px; margin-top: 20px;">🎯 วัตถุประสงค์ของโครงงาน</h3>
+                    <p>1. เพื่อออกแบบและพัฒนาเว็บไซต์ต้นแบบ (Prototype) สำหรับบริการเช่าพาวเวอร์แบงค์</p>
+                    <p>2. เพื่อประยุกต์ใช้ความรู้ด้านเทคโนโลยีธุรกิจดิจิทัลในการสร้างแบบจำลองธุรกิจยุคใหม่</p>
+                    <p>3. เพื่อศึกษาการพัฒนาระบบสลับหน้าแบบ Single Page Application (SPA) ด้วย HTML, CSS และ JavaScript</p>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-links">
+                <a href="javascript:void(0)" onclick="showPage('home')">หน้าแรก</a>
+                <a href="javascript:void(0)" onclick="showPage('stations')">จุดให้บริการ</a>
+                <a href="javascript:void(0)" onclick="showPage('howto')">วิธีใช้งาน</a>
+                <a href="javascript:void(0)" onclick="showPage('price')">ราคา</a>
+                <a href="javascript:void(0)" onclick="showPage('terms')">นโยบายความเป็นส่วนตัว</a>
+            </div>
+            <hr style="margin: 15px 0; border: 0; border-top: 1px solid #334155;">
+            <p>© 2026 PowerGo | เว็บไซต์โครงงานเพื่อการศึกษา</p>
+        </footer>
+
+    </div>
+
+    <!-- FLOATING NAVIGATION -->
+    <div class="floating-navigation">
+        <button onclick="goBackPage()" title="ย้อนกลับ">⬅️ <span>ย้อนกลับ</span></button>
+        <button onclick="showPage('home')" title="หน้าแรก">🏠 <span>หน้าแรก</span></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>จุดให้บริการ | PowerGo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-wrapper">
+
+        <!-- HEADER -->
+        <header class="header">
+            <div class="logo">
+                <span>⚡</span> PowerGo
+                <small>POWER BANK SHARING</small>
+            </div>
+            <nav>
+                <a href="index.html">หน้าแรก</a>
+                <a href="stations.html">จุดให้บริการ</a>
+                <a href="howto.html">วิธีใช้งาน</a>
+                <a href="price.html">ราคา</a>
+                <a href="about.html">เกี่ยวกับเรา</a>
+                <a href="login.html" class="login-btn">เข้าสู่ระบบ</a>
+            </nav>
+        </header>
+
+        <!-- เนื้อหาประจำหน้า -->
+        <section class="section">
+            <!-- ปุ่มย้อนกลับหน้าแรก -->
+            <button class="back-btn" onclick="location.href='index.html'">
+                ⬅️ กลับหน้าแรก
+            </button>
+
+            <h1 style="margin-top: 15px; color: #007bff;">📍 จุดให้บริการสถานีทั้งหมด</h1>
+            <p>ค้นหาสถานีเช่าและคืนพาวเวอร์แบงค์ PowerGo ใกล้บ้านคุณ</p>
+
+            <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+
+            <!-- ข้อมูลจำลองสำหรับส่งอาจารย์ -->
+            <div class="station-list">
+                <div class="station-item">
+                    <div>
+                        <h3>🏢 สยามสแควร์ วัน (ชั้น 1)</h3>
+                        <p>เปิดบริการ: 10:00 - 22:00 น.</p>
+                    </div>
+                    <div class="available" style="color: green;"><b>พร้อมให้บริการ 12 เครื่อง</b></div>
+                </div>
+
+                <div class="station-item">
+                    <div>
+                        <h3>🛍️ MBK Center (ชั้น G)</h3>
+                        <p>เปิดบริการ: 10:00 - 22:00 น.</p>
+                    </div>
+                    <div class="warning" style="color: orange;"><b>เหลือน้อย 3 เครื่อง</b></div>
+                </div>
+
+                <div class="station-item">
+                    <div>
+                        <h3>🏬 เซ็นทรัลเวิลด์ (ชั้น 3)</h3>
+                        <p>เปิดบริการ: 10:00 - 22:00 น.</p>
+                    </div>
+                    <div class="available" style="color: green;"><b>พร้อมให้บริการ 8 เครื่อง</b></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 PowerGo | เว็บไซต์โครงงานเพื่อการศึกษา</p>
+        </footer>
+
+    </div>
+
+    <!-- FLOATING NAVIGATION (ลอยทุกหน้า) -->
+    <div class="floating-navigation">
+        <button onclick="history.back()" title="ย้อนกลับ">⬅️ <span>ย้อนกลับ</span></button>
+        <button onclick="location.href='index.html'" title="หน้าแรก">🏠 <span>หน้าแรก</span></button>
+    </div>
+
+</body>
+</html>
